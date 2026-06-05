@@ -1,0 +1,65 @@
+/**
+ * SokoHub RTL (Right-to-Left) Stylesheet
+ * Loaded automatically when admin enables RTL in Localization → Region & Format
+ * Supports Arabic, Hebrew, Urdu, Persian, and other RTL languages.
+ */
+
+/* ── Text alignment & direction ─────────────────────────────── */
+body                        { direction: rtl; text-align: right; }
+input, textarea, select     { direction: rtl; text-align: right; }
+
+/* ── Flex row reversal ──────────────────────────────────────── */
+.topbar-links,
+.nav-links,
+.footer-grid,
+.product-card,
+.cart-row,
+.breadcrumb,
+.form-row                   { flex-direction: row-reverse; }
+
+/* ── Padding/margin mirror ──────────────────────────────────── */
+.container                  { padding-right: 16px; padding-left: 16px; }
+
+/* Breadcrumb separator */
+.breadcrumb a::after        { content: ' ‹ '; }
+.breadcrumb a:first-child::after { content: ''; }
+
+/* ── Sidebar (admin panel) ──────────────────────────────────── */
+.admin-sidebar              { right: 0; left: auto; border-right: none; border-left: 1px solid #1e293b; }
+.admin-main                 { margin-right: 260px; margin-left: 0; }
+
+/* ── Search bar ─────────────────────────────────────────────── */
+.search-bar input           { padding-right: 44px; padding-left: 16px; }
+.search-bar button          { right: auto; left: 4px; }
+
+/* ── Product price & badges ─────────────────────────────────── */
+.product-badge              { right: auto; left: 12px; }
+.pprice                     { flex-direction: row-reverse; }
+
+/* ── Dropdown menus ─────────────────────────────────────────── */
+.dropdown-menu,
+#currency_dropdown          { right: 0; left: auto; text-align: right; }
+
+/* ── Buttons with icons ─────────────────────────────────────── */
+.btn                        { flex-direction: row-reverse; }
+
+/* ── Cart summary ───────────────────────────────────────────── */
+.cart-summary               { text-align: right; }
+.order-row                  { flex-direction: row-reverse; }
+
+/* ── Form labels ────────────────────────────────────────────── */
+label                       { display: block; text-align: right; }
+.form-hint                  { text-align: right; }
+
+/* ── Footer ─────────────────────────────────────────────────── */
+.footer-brand               { text-align: right; }
+.social-links               { flex-direction: row-reverse; }
+.footer-col ul              { padding-right: 0; padding-left: 0; text-align: right; }
+
+/* ── Number inputs keep LTR ─────────────────────────────────── */
+input[type="number"],
+input[type="tel"],
+input[type="email"]         { direction: ltr; text-align: left; }
+
+/* ── Alerts & flash messages ────────────────────────────────── */
+.alert                      { text-align: right; }
